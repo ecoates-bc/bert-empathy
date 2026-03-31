@@ -1,0 +1,19 @@
+\begin{thebibliography}{3}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+
+\bibitem[{Devlin et~al.(2018)Devlin, Chang, Lee, and Toutanova}]{bert}
+Jacob Devlin, Ming{-}Wei Chang, Kenton Lee, and Kristina Toutanova. 2018.
+\newblock \href {http://arxiv.org/abs/1810.04805} {{BERT:} pre-training of deep bidirectional transformers for language understanding}.
+\newblock \emph{CoRR}, abs/1810.04805.
+
+\bibitem[{Elsner and Charniak(2008)}]{elsner}
+Micha Elsner and Eugene Charniak. 2008.
+\newblock \href {https://aclanthology.org/P08-1095/} {You talking to me? a corpus and algorithm for conversation disentanglement}.
+\newblock In \emph{Proceedings of ACL-08: HLT}, pages 834--842, Columbus, Ohio. Association for Computational Linguistics.
+
+\bibitem[{Sharma et~al.(2020)Sharma, Miner, Atkins, and Althoff}]{epitome}
+Ashish Sharma, Adam Miner, David Atkins, and Tim Althoff. 2020.
+\newblock \href {https://doi.org/10.18653/v1/2020.emnlp-main.425} {A computational approach to understanding empathy expressed in text-based mental health support}.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)}, pages 5263--5276, Online. Association for Computational Linguistics.
+
+\end{thebibliography}

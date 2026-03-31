@@ -1,0 +1,15 @@
+services:
+  amdgpu:
+    image: rocm
+    devices:
+      - /dev/kfd
+      - /dev/dri
+    security_opt:
+      - seccomp=unconfined
+    environment:
+      - HF_TOKEN=${HF_TOKEN}
+      - HIP_VISIBLE_DEVICES=${HIP_VISIBLE_DEVICES}
+      - TORCH_USE_HIP_DSA=1
+      - AMD_SERIALIZE_KERNEL=3
+    stdin_open: true
+    tty: true
